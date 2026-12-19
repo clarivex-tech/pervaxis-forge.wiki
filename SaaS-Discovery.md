@@ -1,0 +1,1 @@
+https://superframeworks.com/articles/untapped-underserved-micro-saas-niches
