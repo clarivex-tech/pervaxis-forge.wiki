@@ -1,27 +1,13 @@
 1. https://superframeworks.com/articles/untapped-underserved-micro-saas-niches
 1. https://bigideasdb.com/business-pain-points-2026
 1. https://kdhnews.com/news/nation/small-business-owners-feel-like-they-re-treading-water-during-the-holidays/article_ef905044-220e-5c9e-b463-2a26bb8297b7.html
-Idea lists and niche research
-
-Starter Story's micro SaaS ideas
- lists real products with reported monthly revenue, such as quoting software for low-voltage contractors.
-
-Proven SaaS's top 50 niches
- scores niches by Reddit pain and revenue signals, and mentions regulated onboarding.
-
-Groundwork's 20 ideas
- argues that independent operators with 1–5 locations are underserved.
-
-Indie Hackers' Micro SaaS Inspiration Box
- offers 200+ ideas and 700+ examples.
-
-Pain-point databases from real complaints
-
-Business Ideas DB
- has 30 ideas from Reddit threads, including invoice follow-up for plumbers and trade contractors.
-
-StartupIdeasDB's Reddit Problem Finder
- is a free tool for finding problems people discuss.
-
-BigIdeasDB
- ranks pain points using Capterra, G2 and app-store reviews.
+- [Untapped & Underserved Micro SaaS Niches for 2026 (Superframeworks)](https://superframeworks.com/articles/untapped-underserved-micro-saas-niches)
+- [Starter Story: Micro SaaS Ideas](https://www.starterstory.com/data/micro-saas-ideas)
+- [Proven SaaS: Top 50 Micro-SaaS Niches](https://proven-saas.com/guides/top-50-micro-saas-niches)
+- [Groundwork: 20 Micro SaaS Ideas for Non-Technical Founders](https://groundworkblog.com/articles/micro-saas-ideas-for-non-technical-founders)
+- [Indie Hackers: Micro SaaS Inspiration Box](https://www.indiehackers.com/product/micro-saas-inspiration-box)
+- [Indie Hackers: One Micro SaaS Idea Every Week](https://www.indiehackers.com/post/i-m-sharing-one-micro-saas-idea-worth-building-every-week-xVSOMsRZRuZI0jOBg1HJ)
+- [Business Ideas DB: Reddit Business Ideas](https://businessideasdb.com/reddit-business-ideas)
+- [StartupIdeasDB: Reddit Problem Finder](https://startupideasdb.com/tools/reddit-problem-finder)
+- [BigIdeasDB: Business Pain Points](https://bigideasdb.com/business-pain-points-2026)
+- [Rocket.new: 25 AI Micro SaaS Ideas](https://www.rocket.new/blog/ai-micro-saas-ideas-backed-by-real-revenue-data)
